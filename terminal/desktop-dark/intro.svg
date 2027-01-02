@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 420" width="846" height="420" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<style>
+.cursor { animation: blink 1s step-end infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#1d2433" opacity=".4"/></pattern>
+<path d="M0 8Q0 0 8 0H838Q846 0 846 8V420Q846 420 846 420H0Q0 420 0 420Z" fill="#0f141c"/>
+<path d="M0 8Q0 0 8 0H838Q846 0 846 8V420Q846 420 846 420H0Q0 420 0 420Z" fill="url(#dots)"/>
+<text x="20.0" y="32.0" font-size="6.08" fill="#e6edf3" textLength="0.0"></text>
+<text x="20.0" y="39.0" font-size="6.08" fill="#e6edf3" textLength="0.0"></text>
+<text x="169.7" y="46.0" font-size="6.08" fill="#e6edf3" textLength="25.6">-:..::-</text>
+<text x="147.8" y="53.0" font-size="6.08" fill="#e6edf3" textLength="73.0">:..::::::::::::::..:</text>
+<text x="133.1" y="60.0" font-size="6.08" fill="#e6edf3" textLength="98.5">:.:::::::::::::::::::::::.:</text>
+<text x="118.5" y="67.0" font-size="6.08" fill="#e6edf3" textLength="146.0">:::::::::::::::::::::::::::::::::::::..:</text>
+<text x="111.2" y="74.0" font-size="6.08" fill="#e6edf3" textLength="160.6">.:::::::::::::::::::::::::::::::::::::::::..</text>
+<text x="104.0" y="80.9" font-size="6.08" fill="#e6edf3" textLength="175.2">.:::::::::::::::::::::::::::::::::::::::::::::::</text>
+<text x="96.6" y="87.9" font-size="6.08" fill="#e6edf3" textLength="189.8">.:::::::::::..:::::::::::...::::::::::::::::::::::.:</text>
+<text x="89.3" y="94.9" font-size="6.08" fill="#e6edf3" textLength="200.8">.:::..:::......:::::::::::..::...::::..:.:::::::::::::.</text>
+<text x="82.0" y="101.9" font-size="6.08" fill="#e6edf3" textLength="211.7">.................:....::.........:::::......:...:::::::::.</text>
+<text x="78.4" y="108.9" font-size="6.08" fill="#e6edf3" textLength="219.0">..................................................:::::::::.</text>
+<text x="74.8" y="115.9" font-size="6.08" fill="#e6edf3" textLength="222.7">............................................::.........:..::.</text>
+<text x="74.8" y="122.9" font-size="6.08" fill="#e6edf3" textLength="226.3">..............................:........:..:=#+:..::........::.</text>
+<text x="78.4" y="129.9" font-size="6.08" fill="#e6edf3" textLength="222.7">..........:....:-:...:-=:.:-=:....:-+#--*%%%%*:.=*:.........:</text>
+<text x="78.4" y="136.9" font-size="6.08" fill="#e6edf3" textLength="222.7">:........-=:-:-*#**#%%%%%%%%+-=+*#%%%%%%%%%%%%%*%%*::......::</text>
+<text x="82.0" y="143.9" font-size="6.08" fill="#e6edf3" textLength="211.7">......:-=++++#%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%*......</text>
+<text x="85.7" y="150.9" font-size="6.08" fill="#e6edf3" textLength="208.0">.....-+++++*%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%::....</text>
+<text x="89.3" y="157.9" font-size="6.08" fill="#e6edf3" textLength="200.8">....=+++++*%####%%%%%%%%%%%%%%%%%%%%*+=====+*%%%%%-:::.</text>
+<text x="89.3" y="164.9" font-size="6.08" fill="#e6edf3" textLength="200.8">....=+++=-:::::::::-*%%%%%%%%%%%#=::::::::::.:=%%%+.::.</text>
+<text x="93.0" y="171.8" font-size="6.08" fill="#e6edf3" textLength="197.1">...++=:..::::::::...-%%%%%%%%%#:.:::::::::::::-#%*.:::</text>
+<text x="93.0" y="178.8" font-size="6.08" fill="#e6edf3" textLength="193.4">...++..:-+*#%%%##*+==#%%%%%%%%%##%%%%%%%%%%#*=:-%#.:.</text>
+<text x="93.0" y="185.8" font-size="6.08" fill="#e6edf3" textLength="204.4">:..=+=+++%#=-::--+#*++-#%%%%%%%%%%#-::::--+%%%%%%%:.:=+=</text>
+<text x="82.0" y="192.8" font-size="6.08" fill="#e6edf3" textLength="219.0">-==-..-+++++-:--:..:::=#*=-#%%%%%%%%#:-::.::=::#%%%%%::##+**</text>
+<text x="78.4" y="199.8" font-size="6.08" fill="#e6edf3" textLength="226.3">-=--=-.-++++-:%%:...:-%+%%%*#%%%%%%%%***...::*@--%%%%#:**:--+*</text>
+<text x="78.4" y="206.8" font-size="6.08" fill="#e6edf3" textLength="226.3">+-==-=-:+++++*%@:....*%%%%%%#%%%%%%%%%%%:...:%%%%%%%%*-*:-+*#=</text>
+<text x="78.4" y="213.8" font-size="6.08" fill="#e6edf3" textLength="226.3">=++=::--+++++#%%#---=#%%%%%#-%%%%%%%%%%%+---=#%%%%%%%+*:-:+%%+</text>
+<text x="78.4" y="220.8" font-size="6.08" fill="#e6edf3" textLength="222.7">-++-=---=+++#%%%%%%%%%%%%%%=-%%%%%%%%%%%%%%%%%%%%%%%%=*-+--%#</text>
+<text x="82.0" y="227.8" font-size="6.08" fill="#e6edf3" textLength="219.0">-+------+++#%%%%%%%%%%%%%%-#%%%%%%%%%%%%%%%%%%%%%%%%-%-=-*#-</text>
+<text x="85.7" y="234.8" font-size="6.08" fill="#e6edf3" textLength="211.7">==----:+++#%%%%%%%%%%%%%%#%%%%%%%%%%%%%%%%%%%%%%%%*----*#-</text>
+<text x="89.3" y="241.8" font-size="6.08" fill="#e6edf3" textLength="204.4">-+=-=:+++*%%%%%%%%%%%%%+--#%*==#%%%%%%%%%%%%%%%%%-=**%*-</text>
+<text x="93.0" y="248.8" font-size="6.08" fill="#e6edf3" textLength="193.4">-=++:=++*%%%%%%%%%%%%%%#*+%%%%%%%%%%%%%%%%%%%%%%-#%*=</text>
+<text x="100.3" y="255.8" font-size="6.08" fill="#e6edf3" textLength="178.8">----+++#%%%%%##%%%%%%%%%%%%%%%%%%%%%%*#%%%%%%*:+-</text>
+<text x="111.2" y="262.7" font-size="6.08" fill="#e6edf3" textLength="156.9">-+++*%%%%=-*%%%%%%%%%%%%%%%%%%%#*=:+%%%%%%-</text>
+<text x="114.9" y="269.7" font-size="6.08" fill="#e6edf3" textLength="149.7">:+++#%%%*-::-=*++++*+**+++++**-:-#%%%%%%+</text>
+<text x="118.5" y="276.7" font-size="6.08" fill="#e6edf3" textLength="142.3">-++*#%%%##=::-*#%%%%%%%##*=--=#%%%%%%%+</text>
+<text x="122.2" y="283.7" font-size="6.08" fill="#e6edf3" textLength="135.0">-=+*#%%%%%%#=------------=*%%%%%%%%%+</text>
+<text x="129.5" y="290.7" font-size="6.08" fill="#e6edf3" textLength="124.1">-++*%%%%%%%%%##****##%%%%%%%%%%%*-</text>
+<text x="133.1" y="297.7" font-size="6.08" fill="#e6edf3" textLength="120.5">:-+*#%%%%%%#+======*%%%%%%%%%*--:</text>
+<text x="133.1" y="304.7" font-size="6.08" fill="#e6edf3" textLength="120.5">:-:-+*#%%%%%%#****#%%%%%%%%#--=*:</text>
+<text x="133.1" y="311.7" font-size="6.08" fill="#e6edf3" textLength="120.5">-++---=*#%%%%%%%%%%%%%%%#+--=+##:</text>
+<text x="133.1" y="318.7" font-size="6.08" fill="#e6edf3" textLength="120.5">-+++++-:-+#%%%%%%%%%%#*=-=++*#%#:</text>
+<text x="133.1" y="325.7" font-size="6.08" fill="#e6edf3" textLength="120.5">-+++++++=----=+**++----++++#%%%%:</text>
+<text x="122.2" y="332.7" font-size="6.08" fill="#e6edf3" textLength="156.9">-:::++++++++++++=====++++++*#%%%%%%-:::::-=</text>
+<text x="107.6" y="339.7" font-size="6.08" fill="#e6edf3" textLength="186.2">:::::::=++++++++++++++++++++++*%%%%%%%%#*#+-:-::::-</text>
+<text x="93.0" y="346.7" font-size="6.08" fill="#e6edf3" textLength="215.3">::::::::++++++++++++++++++++++++*%%%%%%%%%%%%%%%---::-:----</text>
+<text x="74.8" y="353.6" font-size="6.08" fill="#e6edf3" textLength="255.5">::::::::::::-+++++++++++++++++++++*#%%%%%%%%%%%%%%%%#:-:::-:---:-----+</text>
+<text x="56.5" y="360.6" font-size="6.08" fill="#e6edf3" textLength="292.0">::::::::::::::::::=+++++++++++++++++*##%%%%%%%%%%%%%%%%%#------::----:------:---</text>
+<text x="34.6" y="367.6" font-size="6.08" fill="#e6edf3" textLength="332.1">-::::::::::::::::::::::::=+++++++++++++**#%%%%%%%%%%%%%%%%%%%*----::--:-:--:--::--:-------=</text>
+<text x="20.0" y="374.6" font-size="6.08" fill="#e6edf3" textLength="361.3">::::::::::::::::::::::::::::::-++++++++++*#%%%%%%%%%%%%%%%%%%%%*-:---:---:--:--:---:---:--::-------</text>
+<text x="20.0" y="381.6" font-size="6.08" fill="#e6edf3" textLength="365.0">::::::::::::::::::::::::::::::::--++=++*#%%%%%%%%%%%%%%#**+#*=----:----:::-----:---:---:---:---:--:-</text>
+<text x="20.0" y="388.6" font-size="6.08" fill="#e6edf3" textLength="365.0">:::::::::::::::::::::::::::::::::::--=++**%%%%%%%#++*=+++=-----::-----:--:---:-:---:-------:---:--:-</text>
+<text x="412" y="62" font-size="13.5" font-weight="700" fill="#62ef8a">roshan@roshan_os ~ % <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="412" y="98" font-size="23" fill="#e6edf3" font-weight="700">Roshan Lal Yogi</text>
+<text x="412" y="124" font-size="12.5" fill="#e6edf3" >Research intern at Samsung R&amp;D Institute India</text>
+<text x="412" y="146" font-size="12.5" fill="#8b949e" >I build everything.</text>
+<text x="412" y="204" font-size="13.5" font-weight="700" fill="#62ef8a">roshan@roshan_os ~ % <tspan fill="#e6edf3">cat skills.yaml</tspan></text>
+<text x="412" y="234" font-size="12.5" fill="#8b949e" >mobile:</text>
+<text x="488" y="234" font-size="12.5" fill="#e6edf3" >Flutter, Kotlin, Jetpack Compose</text>
+<text x="412" y="259" font-size="12.5" fill="#8b949e" >web:</text>
+<text x="488" y="259" font-size="12.5" fill="#e6edf3" >React, Next.js, TypeScript, Three.js</text>
+<text x="412" y="284" font-size="12.5" fill="#8b949e" >ai:</text>
+<text x="488" y="284" font-size="12.5" fill="#e6edf3" >LLMs, MCP, vector search, OpenCV</text>
+<text x="412" y="309" font-size="12.5" fill="#8b949e" >backend:</text>
+<text x="488" y="309" font-size="12.5" fill="#e6edf3" >Python, FastAPI, Supabase, Firebase</text>
+<text x="412" y="334" font-size="12.5" fill="#8b949e" >data:</text>
+<text x="488" y="334" font-size="12.5" fill="#e6edf3" >PostgreSQL, SQLite, MySQL, MongoDB</text>
+<text x="412" y="359" font-size="12.5" fill="#8b949e" >plugins:</text>
+<text x="488" y="359" font-size="12.5" fill="#e6edf3" >VS Code and Chrome extensions</text>
+</svg>

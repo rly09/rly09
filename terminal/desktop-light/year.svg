@@ -1,0 +1,384 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 210" width="846" height="210" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<style>
+.cursor { animation: blink 1s step-end infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#e1e4e8" opacity=".4"/></pattern>
+<path d="M0 0Q0 0 0 0H846Q846 0 846 0V210Q846 210 846 210H0Q0 210 0 210Z" fill="#ffffff"/>
+<path d="M0 0Q0 0 0 0H846Q846 0 846 0V210Q846 210 846 210H0Q0 210 0 210Z" fill="url(#dots)"/>
+<text x="20" y="40" font-size="13.5" font-weight="700" fill="#008033">roshan@roshan_os ~ % <tspan fill="#24292f">git log --since=1.year</tspan></text>
+<text x="27.6038" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="27.6038" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="42.8113" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="42.8113" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="42.8113" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="42.8113" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="42.8113" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="42.8113" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="42.8113" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="58.0189" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="73.2264" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="88.434" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="88.434" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="103.642" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="118.849" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="118.849" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="134.057" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="134.057" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="149.264" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="164.472" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="179.679" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="194.887" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="210.094" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="225.302" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="225.302" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="240.509" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="240.509" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="240.509" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="240.509" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="240.509" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="240.509" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="240.509" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="255.717" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="255.717" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="255.717" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="255.717" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="255.717" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="255.717" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="255.717" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="270.925" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="270.925" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="270.925" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="270.925" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="270.925" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="270.925" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="270.925" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="286.132" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="286.132" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="286.132" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="286.132" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="286.132" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="286.132" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="286.132" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="301.34" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="301.34" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="301.34" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="301.34" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="301.34" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="301.34" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="301.34" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="316.547" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="316.547" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="316.547" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="316.547" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="316.547" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="316.547" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="316.547" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="331.755" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="331.755" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="331.755" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="331.755" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="331.755" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="331.755" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="331.755" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="346.962" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="346.962" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="346.962" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="346.962" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="346.962" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="346.962" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="346.962" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="362.17" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="362.17" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="377.377" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="377.377" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="377.377" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="377.377" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="377.377" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="377.377" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="377.377" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="392.585" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="392.585" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="392.585" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="392.585" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="392.585" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="392.585" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="392.585" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="407.792" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="407.792" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="423" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="423" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="423" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="423" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="423" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="423" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="423" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="438.208" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="438.208" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="438.208" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="438.208" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="438.208" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="438.208" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="438.208" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="453.415" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="453.415" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="453.415" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="453.415" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="453.415" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="453.415" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="453.415" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="468.623" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="483.83" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="499.038" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="499.038" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="514.245" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="514.245" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="514.245" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="514.245" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="514.245" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="514.245" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="514.245" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="529.453" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="529.453" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="529.453" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="529.453" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="529.453" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="529.453" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="529.453" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="544.66" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="544.66" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="544.66" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="544.66" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="544.66" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="544.66" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="544.66" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="559.868" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="559.868" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="559.868" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="559.868" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="559.868" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="559.868" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="559.868" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="575.075" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="575.075" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="590.283" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="590.283" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="590.283" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="590.283" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="590.283" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="590.283" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="590.283" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="605.491" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="605.491" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="620.698" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="620.698" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="635.906" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="635.906" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="651.113" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="651.113" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="666.321" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="666.321" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="666.321" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="666.321" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="666.321" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="666.321" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="666.321" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="681.528" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="681.528" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="681.528" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="681.528" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="681.528" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="681.528" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="681.528" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="696.736" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="696.736" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="711.943" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="711.943" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="711.943" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="711.943" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="711.943" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="711.943" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="711.943" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="727.151" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="727.151" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.9">#</text>
+<text x="727.151" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="727.151" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="727.151" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="727.151" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.9">#</text>
+<text x="727.151" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="742.358" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="742.358" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="742.358" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="742.358" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="742.358" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="742.358" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="742.358" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="757.566" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="1">@</text>
+<text x="757.566" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="757.566" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="757.566" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="757.566" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="757.566" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="757.566" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="113" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="128" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="772.774" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="787.981" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="787.981" y="83" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="787.981" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="787.981" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="787.981" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="787.981" y="143" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="787.981" y="158" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="803.189" y="68" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="803.189" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="803.189" y="98" font-size="13" fill="#57606a" text-anchor="middle" opacity="0.45">.</text>
+<text x="803.189" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.9">#</text>
+<text x="803.189" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.9">#</text>
+<text x="803.189" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="803.189" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="818.396" y="68" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="818.396" y="83" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="818.396" y="98" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="818.396" y="113" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="1">@</text>
+<text x="818.396" y="128" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="818.396" y="143" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.55">:</text>
+<text x="818.396" y="158" font-size="13" fill="#008033" font-weight="700" text-anchor="middle" opacity="0.75">+</text>
+<text x="20" y="191" font-size="13" fill="#24292f" >865 contributions in the last year</text>
+<text x="826" y="191" font-size="13" fill="#57606a" text-anchor="end">30 public repos, 8 followers</text>
+</svg>

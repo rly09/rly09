@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 735" width="400" height="735" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<style>
+.cursor { animation: blink 1s step-end infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#e1e4e8" opacity=".4"/></pattern>
+<path d="M0 8Q0 0 8 0H392Q400 0 400 8V735Q400 735 400 735H0Q0 735 0 735Z" fill="#ffffff"/>
+<path d="M0 8Q0 0 8 0H392Q400 0 400 8V735Q400 735 400 735H0Q0 735 0 735Z" fill="url(#dots)"/>
+<text x="20.0" y="28.0" font-size="6.00" fill="#24292f" textLength="0.0"></text>
+<text x="20.0" y="34.9" font-size="6.00" fill="#24292f" textLength="0.0"></text>
+<text x="167.6" y="41.8" font-size="6.00" fill="#24292f" textLength="25.2">%@@@@@%</text>
+<text x="146.0" y="48.7" font-size="6.00" fill="#24292f" textLength="72.0">@@@@@@@@@@@@@@@@@@@@</text>
+<text x="131.6" y="55.6" font-size="6.00" fill="#24292f" textLength="97.2">@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="117.2" y="62.5" font-size="6.00" fill="#24292f" textLength="144.0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="110.0" y="69.4" font-size="6.00" fill="#24292f" textLength="158.4">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="102.8" y="76.3" font-size="6.00" fill="#24292f" textLength="172.8">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="95.6" y="83.2" font-size="6.00" fill="#24292f" textLength="187.2">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="88.4" y="90.1" font-size="6.00" fill="#24292f" textLength="198.0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="81.2" y="97.0" font-size="6.00" fill="#24292f" textLength="208.8">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="77.6" y="103.9" font-size="6.00" fill="#24292f" textLength="216.0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="74.0" y="110.8" font-size="6.00" fill="#24292f" textLength="219.6">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@</text>
+<text x="74.0" y="117.7" font-size="6.00" fill="#24292f" textLength="223.2">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@#=*@@@@@@@@@@@@@@@@</text>
+<text x="77.6" y="124.6" font-size="6.00" fill="#24292f" textLength="219.6">@@@@@@@@@@@@@@@@%@@@@@%#@@@%#@@@@@@%*=%%+----+@@#+@@@@@@@@@@@</text>
+<text x="77.6" y="131.4" font-size="6.00" fill="#24292f" textLength="219.6">@@@@@@@@@%#@%@%+=++=--------*%#*+=-------------+--+@@@@@@@@@@</text>
+<text x="81.2" y="138.3" font-size="6.00" fill="#24292f" textLength="208.8">@@@@@@@%#****=-------------------------------------+@@@@@@</text>
+<text x="84.8" y="145.2" font-size="6.00" fill="#24292f" textLength="205.2">@@@@@%*****+---------------------------------------@@@@@@</text>
+<text x="88.4" y="152.1" font-size="6.00" fill="#24292f" textLength="198.0">@@@@#*****+-====--------------------+*#####*+-----%@@@@</text>
+<text x="88.4" y="159.0" font-size="6.00" fill="#24292f" textLength="198.0">@@@@#***#%@@@@@@@@@%+-----------=#@@@@@@@@@@@@#---*@@@@</text>
+<text x="92.0" y="165.9" font-size="6.00" fill="#24292f" textLength="194.4">@@@**#@@@@@@@@@@@@@@%---------=@@@@@@@@@@@@@@@%=-+@@@@</text>
+<text x="92.0" y="172.8" font-size="6.00" fill="#24292f" textLength="190.8">@@@**@@@%*+=---==+*##=---------==----------=+#@%-=@@@</text>
+<text x="92.0" y="179.7" font-size="6.00" fill="#24292f" textLength="201.6">@@@#*#***-=#%@@%%*=+**%=----------=%@@@@%%*-------@@@#*#</text>
+<text x="81.2" y="186.6" font-size="6.00" fill="#24292f" textLength="216.0">%##%@@%*****%@%%@@@@@@#=+#%=--------=@%@@@@@#@@=-----@@==*++</text>
+<text x="77.6" y="193.5" font-size="6.00" fill="#24292f" textLength="223.2">%#%%#%@%****%@--@@@@@%-*---+=--------+++@@@@@+:%%----=@++@%%*+</text>
+<text x="77.6" y="200.4" font-size="6.00" fill="#24292f" textLength="223.2">*%##%#%@*****+-:@@@@@+------=-----------@@@@@--------+%+@%*+=#</text>
+<text x="77.6" y="207.3" font-size="6.00" fill="#24292f" textLength="223.2">#**#@@%%*****=--=%%%#=-----=%-----------*%%%#=-------*+@%@*--*</text>
+<text x="77.6" y="214.2" font-size="6.00" fill="#24292f" textLength="219.6">%**%#%%%#***=--------------#%------------------------#+%*%%-=</text>
+<text x="81.2" y="221.1" font-size="6.00" fill="#24292f" textLength="216.0">%*%%%%%%***=--------------%=------------------------%-%#%+=%</text>
+<text x="84.8" y="228.0" font-size="6.00" fill="#24292f" textLength="208.8">##%%%%@***=--------------=------------------------+%%%%+=%</text>
+<text x="88.4" y="234.9" font-size="6.00" fill="#24292f" textLength="201.6">%*#%#@***+-------------*%%=-+##=-----------------%#++-+%</text>
+<text x="92.0" y="241.8" font-size="6.00" fill="#24292f" textLength="190.8">%#**@#**+--------------=+*----------------------%=-+#</text>
+<text x="99.2" y="248.7" font-size="6.00" fill="#24292f" textLength="176.4">%%%%***=-----==----------------------+=------+@*%</text>
+<text x="110.0" y="255.6" font-size="6.00" fill="#24292f" textLength="154.8">%***+----#%+-------------------=+#@*------%</text>
+<text x="113.6" y="262.5" font-size="6.00" fill="#24292f" textLength="147.6">@***=---+%@@%#+****+*++*****++%@%=------*</text>
+<text x="117.2" y="269.4" font-size="6.00" fill="#24292f" textLength="140.4">%**+=---==#@@%+=-------==+#%%#=-------*</text>
+<text x="120.8" y="276.3" font-size="6.00" fill="#24292f" textLength="133.2">%#*+=------=#%%%%%%%%%%%%#+---------*</text>
+<text x="128.0" y="283.2" font-size="6.00" fill="#24292f" textLength="122.4">%**+---------==++++==-----------+%</text>
+<text x="131.6" y="290.1" font-size="6.00" fill="#24292f" textLength="118.8">@%*+=------=*######+---------+%%@</text>
+<text x="131.6" y="297.0" font-size="6.00" fill="#24292f" textLength="118.8">@%@%*+=------=++++=--------=%%#+@</text>
+<text x="131.6" y="303.9" font-size="6.00" fill="#24292f" textLength="118.8">%**%%%#+=---------------=*%%#*==@</text>
+<text x="131.6" y="310.8" font-size="6.00" fill="#24292f" textLength="118.8">%*****%@%*=----------=+#%#**+=-=@</text>
+<text x="131.6" y="317.7" font-size="6.00" fill="#24292f" textLength="118.8">%*******#%%%%#*++**%%%%****=----@</text>
+<text x="120.8" y="324.6" font-size="6.00" fill="#24292f" textLength="154.8">%@@@************#####******+=------%@@@@@%#</text>
+<text x="106.4" y="331.4" font-size="6.00" fill="#24292f" textLength="183.6">@@@@@@@#**********************+--------=+=*%@%@@@@%</text>
+<text x="92.0" y="338.3" font-size="6.00" fill="#24292f" textLength="212.4">@@@@@@@@************************+---------------%%%@@%@%%%%</text>
+<text x="74.0" y="345.2" font-size="6.00" fill="#24292f" textLength="252.0">@@@@@@@@@@@@%*********************+=----------------=@%@@@%@%%%@%%%%%*</text>
+<text x="56.0" y="352.1" font-size="6.00" fill="#24292f" textLength="288.0">@@@@@@@@@@@@@@@@@@#*****************+==-----------------=%%%%%%@@%%%%@%%%%%%@%%%</text>
+<text x="34.4" y="359.0" font-size="6.00" fill="#24292f" textLength="327.6">%@@@@@@@@@@@@@@@@@@@@@@@@#*************++=-------------------+%%%%@@%%@%@%%@%%@@%%@%%%%%%%#</text>
+<text x="20.0" y="365.9" font-size="6.00" fill="#24292f" textLength="356.4">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%**********+=--------------------+%@%%%@%%%@%%@%%@%%%@%%%@%%@@%%%%%%%</text>
+<text x="20.0" y="372.8" font-size="6.00" fill="#24292f" textLength="360.0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%**#**+=--------------=++*=+#%%%%@%%%%@@@%%%%%@%%%@%%%@%%%@%%%@%%@%</text>
+<text x="20.0" y="379.7" font-size="6.00" fill="#24292f" textLength="360.0">@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%#**++-------=**+#***#%%%%%@@%%%%%@%%@%%%@%@%%%@%%%%%%%@%%%@%%@%</text>
+<text x="20" y="421" font-size="13.5" font-weight="700" fill="#008033">roshan@roshan_os ~ % <tspan fill="#24292f">whoami</tspan></text>
+<text x="20" y="457" font-size="23" fill="#24292f" font-weight="700">Roshan Lal Yogi</text>
+<text x="20" y="483" font-size="12.5" fill="#24292f" >Research intern at Samsung R&amp;D Institute India</text>
+<text x="20" y="505" font-size="12.5" fill="#57606a" >I build everything.</text>
+<text x="20" y="563" font-size="13.5" font-weight="700" fill="#008033">roshan@roshan_os ~ % <tspan fill="#24292f">cat skills.yaml</tspan></text>
+<text x="20" y="593" font-size="12.5" fill="#57606a" >mobile:</text>
+<text x="96" y="593" font-size="12.5" fill="#24292f" >Flutter, Kotlin, Jetpack Compose</text>
+<text x="20" y="618" font-size="12.5" fill="#57606a" >web:</text>
+<text x="96" y="618" font-size="12.5" fill="#24292f" >React, Next.js, TypeScript, Three.js</text>
+<text x="20" y="643" font-size="12.5" fill="#57606a" >ai:</text>
+<text x="96" y="643" font-size="12.5" fill="#24292f" >LLMs, MCP, vector search, OpenCV</text>
+<text x="20" y="668" font-size="12.5" fill="#57606a" >backend:</text>
+<text x="96" y="668" font-size="12.5" fill="#24292f" >Python, FastAPI, Supabase, Firebase</text>
+<text x="20" y="693" font-size="12.5" fill="#57606a" >data:</text>
+<text x="96" y="693" font-size="12.5" fill="#24292f" >PostgreSQL, SQLite, MySQL, MongoDB</text>
+<text x="20" y="718" font-size="12.5" fill="#57606a" >plugins:</text>
+<text x="96" y="718" font-size="12.5" fill="#24292f" >VS Code and Chrome extensions</text>
+</svg>

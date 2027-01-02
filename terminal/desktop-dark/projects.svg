@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 846 60" width="846" height="60" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<style>
+.cursor { animation: blink 1s step-end infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#1d2433" opacity=".4"/></pattern>
+<path d="M0 0Q0 0 0 0H846Q846 0 846 0V60Q846 60 846 60H0Q0 60 0 60Z" fill="#0f141c"/>
+<path d="M0 0Q0 0 0 0H846Q846 0 846 0V60Q846 60 846 60H0Q0 60 0 60Z" fill="url(#dots)"/>
+<text x="20" y="40" font-size="13.5" font-weight="700" fill="#62ef8a">roshan@roshan_os ~ % <tspan fill="#e6edf3">ls ~/projects</tspan></text>
+</svg>

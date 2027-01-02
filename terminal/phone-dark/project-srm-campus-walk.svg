@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 60" width="400" height="60" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<style>
+.cursor { animation: blink 1s step-end infinite }
+@keyframes blink { 50% { opacity: 0 } }
+@media (prefers-reduced-motion: reduce) { .cursor { animation: none } }
+</style>
+<pattern id="dots" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r=".8" fill="#1d2433" opacity=".4"/></pattern>
+<path d="M0 0Q0 0 0 0H400Q400 0 400 0V60Q400 60 400 60H0Q0 60 0 60Z" fill="#0f141c"/>
+<path d="M0 0Q0 0 0 0H400Q400 0 400 0V60Q400 60 400 60H0Q0 60 0 60Z" fill="url(#dots)"/>
+<text x="20" y="20" font-size="14" fill="#62ef8a" text-decoration="underline">srm-campus-walk</text><text x="380" y="20" font-size="12.5" fill="#8b949e" text-anchor="end">Three.js</text><text x="20" y="41" font-size="12.5" fill="#e6edf3" >My campus as a 3D world in the browser</text>
+</svg>
